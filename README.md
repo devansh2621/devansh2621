@@ -6,7 +6,7 @@ I design hardware from scratch: multilayer PCBs, power architectures and microco
 
 📐 **Tools:** Altium Designer · EasyEDA
 🏭 **Fab:** JLCPCB, hand soldered
-📺 **Build logs:** [YouTube](YOUR_YOUTUBE_LINK) · [LinkedIn]www.linkedin.com/in/devansh6355
+📺 **Build logs:**  [LinkedIn]www.linkedin.com/in/devansh6355
 
 ---
 
