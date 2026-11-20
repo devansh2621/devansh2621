@@ -6,7 +6,7 @@ I design hardware from scratch: multilayer PCBs, power architectures and microco
 
 📐 **Tools:** Altium Designer · EasyEDA
 🏭 **Fab:** JLCPCB, hand soldered
-📺 **Build logs:** [YouTube](YOUR_YOUTUBE_LINK) · [LinkedIn](YOUR_LINKEDIN_LINK)
+📺 **Build logs:** [YouTube](YOUR_YOUTUBE_LINK) · [LinkedIn]www.linkedin.com/in/devansh6355
 
 ---
 
@@ -49,10 +49,24 @@ ADS1256 · 4 differential channels · external 2.5V reference
 my first bare chip ESP32 and PCB antenna
 </td>
 <td width="50%" align="center">
+<a href="https://github.com/devansh2621/ESP32-Custom-Development-Board-with-ESP32-WROOM-32D-Module">
+<img src="https://github.com/devansh2621/ESP32-Custom-Development-Board-with-ESP32-WROOM-32D-Module/raw/main/3d_renders/Top%203d%20render.png" width="100%"><br>
+<b>ESP32 WROOM 32D module board</b></a><br>
+4 layers · CP2102N · dual buck power
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
 <a href="https://github.com/devansh2621/Arduino-Nano-clone-v1.0_to_v2.0_to_v3.0">
 <img src="https://github.com/devansh2621/Arduino-Nano-clone-v1.0_to_v2.0_to_v3.0/raw/main/3d_renders/Nano_3d_top.png" width="100%"><br>
 <b>Arduino Nano compatible</b></a><br>
 ATmega328P · bare CH340G · USB C
+</td>
+<td width="50%" align="center">
+<a href="https://github.com/devansh2621/arduino-uno-clone_v1.0_to_v2.0_to_v2.1_to_v2.2">
+<img src="https://github.com/devansh2621/arduino-uno-clone_v1.0_to_v2.0_to_v2.1_to_v2.2/raw/main/3d_images/UNO_3d.png" width="100%"><br>
+<b>Arduino Uno compatible</b></a><br>
+ATmega328P · CH340G module · my first real PCB
 </td>
 </tr>
 </table>
