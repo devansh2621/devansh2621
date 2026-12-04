@@ -16,7 +16,7 @@ I design hardware from scratch: multilayer PCBs, power architectures and microco
 <tr>
 <td width="50%" align="center">
 <a href="https://github.com/devansh2621/Bare-Chip-ESP32-Custom-Development-Board-with-16MB-Flash-and-PCB-Antenna">
-<img src="https://github.com/devansh2621/Bare-Chip-ESP32-Custom-Development-Board-with-16MB-Flash-and-PCB-Antenna/raw/main/3D_Render_Images/Top_3D.png" width="100%"><br>
+<img src="https://github.com/devansh2621/Bare-Chip-ESP32-Custom-Development-Board-with-16MB-Flash-and-PCB-Antenna/raw/main/3D_Render_Images/Top_3D_V2.1.png" width="100%"><br>
 <b>Bare chip ESP32, 16MB flash</b></a><br>
 4 layers · PCB antenna · dual buck · ideal diode ORing
 </td>
